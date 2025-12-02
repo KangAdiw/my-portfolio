@@ -12,8 +12,8 @@ export const AboutApp = () => {
       </div>
 
       <div className="mt-12 px-6 pb-6">
-        <h1 className="text-2xl font-bold text-white">Frontend Engineer</h1>
-        <p className="text-os-muted">Fresh Graduate | React Enthusiast</p>
+        <h1 className="text-2xl font-bold text-white">Adi Mubarok</h1>
+        <p className="text-os-muted">Frontend Engineer |Fresh Graduate | React Enthusiast</p>
 
         {/* Status Badges */}
         <div className="flex flex-wrap gap-3 mt-4 text-sm">

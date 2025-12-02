@@ -14,9 +14,9 @@ export const MobileFallback = () => {
       <div className="bg-os-panel border border-os-border p-6 rounded-2xl shadow-2xl max-w-md w-full mb-8">
         {/* Avatar & Title */}
         <div className="flex flex-col items-center">
-          <img src="https://ui-avatars.com/api/?name=Dev+Expert&background=0f172a&color=3b82f6&size=128" alt="Profile" className="w-20 h-20 rounded-full border-2 border-blue-500 shadow-lg" />
-          <h1 className="text-xl font-bold mt-3 text-white">Frontend Engineer</h1>
-          <p className="text-sm text-slate-400">Fresh Graduate | React Enthusiast</p>
+          <img src="/images/profile.jpeg" alt="Profile" className="w-20 h-20 rounded-full border-2 border-blue-500 shadow-lg" />
+          <h1 className="text-xl font-bold mt-3 text-white">Adi Mubarok</h1>
+          <p className="text-sm text-slate-400">Frontend Engineer | Fresh Graduate | React Enthusiast</p>
         </div>
 
         <hr className="my-4 border-os-border" />
@@ -39,11 +39,7 @@ export const MobileFallback = () => {
         {/* ACTION BUTTONS */}
         <div className="flex flex-col gap-3">
           {/* DOWNLOAD CV BUTTON (The most important action) */}
-          <a
-            href="/resume.pdf" // Pastikan file CV ada di folder public/
-            target="_blank"
-            className="w-full py-3 bg-blue-600 hover:bg-blue-500 text-white text-md font-semibold rounded-lg flex items-center justify-center transition shadow-lg shadow-blue-600/30"
-          >
+          <a href="#" target="_blank" className="w-full py-3 bg-blue-600 hover:bg-blue-500 text-white text-md font-semibold rounded-lg flex items-center justify-center transition shadow-lg shadow-blue-600/30">
             <Download size={18} className="mr-2" /> Download Resume (PDF)
           </a>
 
