@@ -49,13 +49,13 @@ export const MobileFallback = () => {
 
           {/* Social Links */}
           <div className="flex justify-around gap-2 mt-2">
-            <a href="#" className="p-3 bg-slate-800/50 rounded-full hover:bg-slate-700 transition text-slate-300">
+            <a href="https://github.com/KangAdiw" className="p-3 bg-slate-800/50 rounded-full hover:bg-slate-700 transition text-slate-300">
               <Github size={20} />
             </a>
-            <a href="#" className="p-3 bg-slate-800/50 rounded-full hover:bg-slate-700 transition text-slate-300">
+            <a href="https://www.linkedin.com/in/adi-mubarok-a03038319" className="p-3 bg-slate-800/50 rounded-full hover:bg-slate-700 transition text-slate-300">
               <Linkedin size={20} />
             </a>
-            <a href="mailto:devexpert@example.com" className="p-3 bg-slate-800/50 rounded-full hover:bg-slate-700 transition text-slate-300">
+            <a href="mailto:adimubarok1999@gmail.com" className="p-3 bg-slate-800/50 rounded-full hover:bg-slate-700 transition text-slate-300">
               <Mail size={20} />
             </a>
           </div>
