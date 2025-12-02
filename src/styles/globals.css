@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* === THEME COLORS (Tailwind v4) === */
+@theme {
+  --color-os-bg: #0f172a;
+  --color-os-panel: #1e293b;
+  --color-os-border: #334155;
+  --color-os-text: #f8fafc;
+  --color-os-muted: #94a3b8;
+}
+
+/* === GLOBAL BASE STYLE (tidak pakai @layer base di v4) === */
+body {
+  @apply bg-os-bg text-os-text overflow-hidden;
+  font-family: "Inter", sans-serif;
+}
+
+/* === CUSTOM SCROLLBAR === */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-os-border rounded-full;
+}
+
+@layer utilities {
+  .cursor-default {
+    cursor: default;
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .cursor-grabbing {
+    cursor: grabbing;
+  }
+  .cursor-nwse-resize {
+    cursor: nwse-resize;
+  }
+}
